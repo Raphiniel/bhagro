@@ -1,12 +1,12 @@
 /* ===== Color Palette ===== */
 :root {
-  --primary: #5D4037;       /* Rich brown */
-  --secondary: #8D6E63;     /* Lighter brown */
+  --primary: #64c72b;       /* Rich brown */
+  --secondary: #c2ecb1;     /* Lighter brown */
   --accent: #D7CCC8;        /* Warm beige */
-  --light: #EFEBE9;         /* Light background */
+  --light: #cae9c0;         /* Light background */
   --dark: #3E2723;          /* Dark brown */
   --text: #212121;          /* Main text */
-  --text-light: #757575;    /* Secondary text */
+  --text-light: #adee8e;    /* Secondary text */
   --white: #FFFFFF;
   --highlight: #FFAB00;     /* Gold accent */
 }
